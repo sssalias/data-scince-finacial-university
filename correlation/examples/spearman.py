@@ -4,9 +4,10 @@ from itertools import combinations
 from utils.ranking import rank_values
 from utils.solve_spearman_correlation import solve_spearman_correlation
 
+
 def sparman_exmaple():
     value = {
-        'Эксперт 1': [5, 1, 0, 1, 1, 4, 6, 6, 5, 7, 6, 3, 1, 10, 3],
+        'Эксперт 1': [5, 1, 0, 1, 1, 4, 6, 6, 5, 7, 6, 3, 1, 10, 3, 5],
         'Эксперт 2': [6, 1, 9, 10, 3, 2, 1, 5, 9, 4, 8, 3, 3, 6, 7],
         'Эксперт 3': [2, 5, 4, 5, 8, 3, 9, 10, 4, 1, 6, 5, 6, 2, 8]
     }
